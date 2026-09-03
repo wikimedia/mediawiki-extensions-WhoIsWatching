@@ -27,7 +27,6 @@ use MediaWiki\Html\Html;
 use MediaWiki\MediaWikiServices;
 use MediaWiki\Parser\Parser;
 use MediaWiki\Title\Title;
-use MediaWiki\User\User;
 use Skin;
 
 class Hook implements
@@ -160,7 +159,6 @@ class Hook implements
 			'title-message' => 'whoiswatching-add-title',
 			'category' => 'whoiswatching',
 			'group' => 'neutral',
-			'user-locators' => [ $this->userLocater( ... ) ],
 			'presentation-model' => EchoEventPresentationModel::class,
 		];
 
@@ -173,7 +171,6 @@ class Hook implements
 			'title-message' => 'whoiswatching-remove-title',
 			'category' => 'whoiswatching',
 			'group' => 'neutral',
-			'user-locators' => [ $this->userLocater( ... ) ],
 			'presentation-model' => EchoEventPresentationModel::class,
 		];
 
@@ -195,19 +192,6 @@ class Hook implements
 				$bundleString = 'whoiswatching';
 				break;
 		}
-	}
-
-	/**
-	 * Get users that should be notified for this event.
-	 *
-	 * @param Event $event to be looked at
-	 * @return array
-	 */
-	public function userLocater( Event $event ) {
-		wfDebugLog( 'WhoIsWatching', __METHOD__ );
-		$extra = $event->getExtra();
-		$user = User::newFromID( $extra['userID'] );
-		return [ $user ];
 	}
 
 	/**

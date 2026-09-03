@@ -21,8 +21,9 @@
 namespace MediaWiki\Extension\WhoIsWatching;
 
 use MediaWiki\Config\Config;
-use MediaWiki\Extension\Notifications\Model\Event;
 use MediaWiki\MediaWikiServices;
+use MediaWiki\Notification\RecipientSet;
+use MediaWiki\Notification\Types\WikiNotification;
 use MediaWiki\Title\Title;
 use MediaWiki\User\User;
 
@@ -72,15 +73,12 @@ class Manager {
 		wfDebugLog( 'WhoIsWatching', "Called on $action" );
 		if ( $type[$action] ) {
 			wfDebugLog( 'WhoIsWatching', "Creating event for $action/$title/$user/{$this->agent}" );
-			Event::create( [
-				'type' => 'whoiswatching-' . $action,
-				'title' => $title,
-				'agent' => $this->agent,
-				'extra' => [
-					'userID' => $user->getID(),
+			MediaWikiServices::getInstance()->getNotificationService()->notify(
+				new WikiNotification( 'whoiswatching-' . $action, $title, $this->agent, [
 					'revid' => $title->getLatestRevID()
-				],
-			] );
+				] ),
+				new RecipientSet( $user )
+			);
 		}
 	}
 }
