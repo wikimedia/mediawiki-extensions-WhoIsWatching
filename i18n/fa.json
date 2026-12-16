@@ -25,7 +25,7 @@
 	"specialwhoiswatchingusage": "این صفحهٔ ویژه به خودیِ خود نمی‌تواند مورد استفاده قرار گیرد.",
 	"specialwhoiswatchingaddusers": "افزودن کاربران به مشاهدهٔ صفحه",
 	"specialwhoiswatchingaddbtn": "افزودن کاربران انتخاب‌شده",
-	"whoiswatching_users_pageview": "{{fullurl:Special:WhoIsWatching/$2}} $1 کاربر پی‌گیری‌کننده",
+	"whoiswatching_users_pageview": "{{fullurl:Special:WhoIsWatching/$2}} $1 {{PLURAL:$1|کاربر}} پیگیری‌کننده",
 	"whoiswatching-not-possible-title": "پیگیری صفحه ممکن نیست",
 	"whoiswatching-not-possible": "پیگیری صفحهٔ [[$1]] امکان‌پذیر نیست.",
 	"whoiswatching-usage-title": "نحوهٔ استفاده از این صفحه",
