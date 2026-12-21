@@ -1,0 +1,39 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"right-addpagetoanywatchlist": "[[Special:WhoIsWatching|ٻئے ورتن آلیاں دیاں واچ لسٹاں وچ صفحے شامل کرو]]",
+	"action-addpagetoanywatchlist": "ٻئے ورتن آلیاں دیاں واچ لسٹاں وچ صفحے رلاؤ",
+	"right-removepagefromanywatchlist": "[[Special:WhoIsWatching|ٻئے ورتن آلیاں دیاں واچ لسٹاں توں صفحے ہٹاوو]]",
+	"action-removepagefromanywatchlist": "ٻئے ورتن آلیاں دیاں واچ لسٹاں توں صفحے ہٹاؤ",
+	"right-seepagewatchers": "[[Special:WhoIsWatching|ویکھو کیڑھے ورتن آلے صفحہ ویکھدے پئے ہن]]",
+	"action-seepagewatchers": "ݙیکھو کیڑھے ورتن آلے صفحہ ݙیکھدے پئے ہِن",
+	"echo-category-title-whoiswatching": "میݙی واچ لسٹ وچ تبدیلیاں",
+	"echo-pref-tooltip-whoiswatching": "جݙاں کوئی ٻیا میݙی واچ لسٹ وچ صفحہ شامل کرے تاں میکوں اطلاع ݙیوو۔",
+	"whoiswatching": "کون وکی ورقہ دیکھدا پیا ہے",
+	"whoiswatching-desc": "وکی ورقہ دیکھݨ آلے ورتݨ آلے ناںاں دی فہرست ݙیندا ہے",
+	"specialwhoiswatchingpage": "[[:$1]] تے دیکھݨ آلے",
+	"specialwhoiswatchingusage": "اے خاص ورقہ اپݨے طور تے کائنی ورت سڳدے۔",
+	"specialwhoiswatchingaddusers": "ورقہ دیکھݨ کیتے ورتݨ آلے شامل کرو",
+	"specialwhoiswatchingaddbtn": "چݨے ورتݨ آلے شامل کرو",
+	"whoiswatching_users_pageview": "[{{fullurl:Special:WhoIsWatching/$2}} $1 دیکھݨ آلا {{PLURAL:$1|ورتݨ آلا|ورتݨ آلے}}]",
+	"whoiswatching-not-possible-title": "ناممکن دیکھݨ آلا ورقہ",
+	"whoiswatching-not-possible": "[[$1]] ورقہ دیکھݨ ممکن کائنی۔",
+	"whoiswatching-usage-title": "ایں ورقے کوں کیویں ورتو",
+	"whoiswatching-user-editname": "ورتݨ آلا ناں لکھو:",
+	"whoiswatching-adduser": "ورتݨ آلا شامل کرو",
+	"whoiswatching-deluser": "ورتݨ آلا ہٹاؤ",
+	"whoiswatching-lookup-user": "ورتݨ آلا تلاش",
+	"whoiswatching-permission-denied-title": "اجازت رد",
+	"whoiswatching-permission-denied": "تساں ایں ورقے تے کجھ کائنی کر سڳدے۔ گھٹ توں گھٹ ایں اجازتاں وچوں ہک لوڑیندی ہے: $1",
+	"whoiswatching-lookup-title": "عنوان تلاش",
+	"whoiswatching-title": "عنوان لکھو",
+	"whoiswatching-select-title": "دیکھ فہرست ݙیکھو",
+	"whoiswatching-notification-whoiswatching-remove-header": "دیکھ فہرست توں ورقہ ہٹایا ڳیا",
+	"whoiswatching-notification-whoiswatching-remove-body": "$1 تہاݙی دیکھ فہرست توں $4 ہٹایا۔",
+	"whoiswatching-notification-whoiswatching-add-header": "دیکھ فہرست وچ ورقہ شامل کیتا ڳیا",
+	"whoiswatching-notification-whoiswatching-add-body": "$1 تہاݙی دیکھ فہرست وچ $4 شامل کیتا۔",
+	"whoiswatching-notification-bundle": "$1 دیکھ فہرست تبدیلیاں"
+}
